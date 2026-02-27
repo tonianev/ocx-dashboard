@@ -1,19 +1,43 @@
-# 🎈 Blank app template
+# OCX Dashboard
 
-A simple Streamlit app template for you to modify!
+Streamlit dashboard for viewing customer freight orders and shipment trends from an Excel source.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
+## Status
 
-### How to run it on your own machine
+- Legacy prototype (kept public as a reference implementation)
+- Not intended for production deployment without security and data handling hardening
 
-1. Install the requirements
+## What it does
 
-   ```
-   $ pip install -r requirements.txt
-   ```
+- Provides a simple login screen for demo customer accounts
+- Loads order data from a local Excel export
+- Filters orders by customer and shipment status
+- Displays shipment trends (status, delivery destinations, postal code distribution)
 
-2. Run the app
+## Tech Stack
 
-   ```
-   $ streamlit run streamlit_app.py
-   ```
+- Python
+- Streamlit
+- Pandas
+- Altair
+
+## Run Locally
+
+```bash
+git clone https://github.com/tonianev/ocx-dashboard.git
+cd ocx-dashboard
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+streamlit run streamlit_app.py
+```
+
+## Notes
+
+- Current login credentials in code are demo-only placeholders.
+- Dataset file in this repo is for local demo purposes.
+- For production use: move auth to a secure provider, externalize secrets, and replace local files with governed data access.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
